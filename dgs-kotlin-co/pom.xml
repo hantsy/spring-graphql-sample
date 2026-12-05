@@ -15,7 +15,7 @@
 	<description>dgs-kotlin-co</description>
 	<properties>
 		<java.version>25</java.version>
-		<kotlin.version>2.4.21</kotlin.version>
+		<kotlin.version>2.5.0</kotlin.version>
 		<dgs-platform.version>12.1.1</dgs-platform.version>
 		<dgs-codegen-plugin.version>3.11.0</dgs-codegen-plugin.version>
 		<dgs-codegen-core.version>8.8.0</dgs-codegen-core.version>
