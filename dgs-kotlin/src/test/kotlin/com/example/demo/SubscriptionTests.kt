@@ -76,7 +76,7 @@ class SubscriptionTests {
         """.trimIndent()
 
         val subscription = dgsQueryExecutor.execute(subscriptionQuery, emptyMap())
-        val commentsPublisher = subscription.getData<Publisher<ExecutionResult>>()
+        val commentsPublisher = subscription.getData<Publisher<ExecutionResult>>()!!
 
         val comments = CopyOnWriteArrayList<Map<String, Any>>()
         commentsPublisher.subscribe(object : Subscriber<ExecutionResult> {
@@ -85,7 +85,7 @@ class SubscriptionTests {
             }
 
             override fun onNext(t: ExecutionResult) {
-                val data = t.getData<Map<String, Any>>()
+                val data = t.getData<Map<String, Any>>()!!
                 comments.add(data["commentAdded"] as Map<String, Any>)
             }
 

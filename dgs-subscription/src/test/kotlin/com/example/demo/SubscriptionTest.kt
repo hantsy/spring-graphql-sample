@@ -20,18 +20,18 @@ class SubscriptionTest {
     @Test
     fun testMessages() {
         val executionResult = dgsQueryExecutor.execute("subscription { messageSent { body } }")
-        val publisher = executionResult.getData<Publisher<ExecutionResult>>()
+        val publisher = executionResult.getData<Publisher<ExecutionResult>>()!!
 
         val verifier = StepVerifier.create(publisher)
             .consumeNextWith {
                 assertThat(
-                    it.getData<Map<String, Map<String, Any>>>()["messageSent"]
+                    it.getData<Map<String, Map<String, Any>>>()!!["messageSent"]
                         ?.get("body") as String
                 ).contains("text1")
             }
             .consumeNextWith {
                 assertThat(
-                    it.getData<Map<String, Map<String, Any>>>()["messageSent"]
+                    it.getData<Map<String, Map<String, Any>>>()!!["messageSent"]
                         ?.get("body") as String
                 ).contains("text2")
             }

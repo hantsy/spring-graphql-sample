@@ -121,7 +121,7 @@ class SubscriptionTests {
             }
         """.trimIndent()
         val subscription = dgsQueryExecutor.execute(subscriptionQuery, emptyMap()).awaitSingle()
-        val commentsPublisher = subscription.getData<Publisher<ExecutionResult>>()
+        val commentsPublisher = subscription.getData<Publisher<ExecutionResult>>()!!
 
         val comments = CopyOnWriteArrayList<Comment>()
         commentsPublisher.subscribe(object : Subscriber<ExecutionResult> {
@@ -130,7 +130,7 @@ class SubscriptionTests {
             }
 
             override fun onNext(t: ExecutionResult) {
-                val data = t.getData<Map<String, Any>>()
+                val data = t.getData<Map<String, Any>>()!!
                 val comment = jsonMapper.convertValue(data["commentAdded"], Comment::class.java)
                 comments.add(comment)
                 log.info("Received comment: $comment")

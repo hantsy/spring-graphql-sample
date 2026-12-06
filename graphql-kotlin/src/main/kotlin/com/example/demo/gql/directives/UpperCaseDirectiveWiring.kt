@@ -11,15 +11,15 @@ class UpperCaseDirectiveWiring : KotlinSchemaDirectiveWiring {
         const val name = "uppercase"
     }
 
-    override fun onField(env: KotlinFieldDirectiveEnvironment): GraphQLFieldDefinition {
+    override fun onField(environment: KotlinFieldDirectiveEnvironment): GraphQLFieldDefinition {
 
-        val field = env.element
+        val field = environment.element
         val dataFetcher = DataFetcherFactories
             .wrapDataFetcher(
-                env.getDataFetcher()
+                environment.getDataFetcher()
             ) { _, value -> if (value is String && value.isNotEmpty()) value.uppercase(Locale.getDefault()) else value }
 
-        env.setDataFetcher(dataFetcher)
+        environment.setDataFetcher(dataFetcher)
         return field
     }
 }

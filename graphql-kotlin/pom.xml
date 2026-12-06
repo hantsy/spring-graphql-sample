@@ -199,7 +199,6 @@
 				<configuration>
 					<args>
 						<arg>-Xjsr305=strict</arg>
-						<arg>-Xannotation-default-target=param-property</arg>
 						<arg>-opt-in=kotlin.RequiresOptIn</arg>
 						<arg>-opt-in=kotlinx.coroutines.ExperimentalCoroutinesApi</arg>
 					</args>
