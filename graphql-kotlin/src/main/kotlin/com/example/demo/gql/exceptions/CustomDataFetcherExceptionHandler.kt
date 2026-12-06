@@ -46,7 +46,7 @@ class ValidationDataFetchingGraphQLError(
     val constraintErrors: List<ConstraintError>,
     path: ResultPath,
     exception: Throwable,
-    sourceLocation: SourceLocation
+    sourceLocation: SourceLocation?
 ) : ExceptionWhileDataFetching(
     path,
     exception,

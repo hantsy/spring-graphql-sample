@@ -63,7 +63,7 @@ class DataInitializer(
 
             posts.saveAll(data)
                 .onEach {
-                    (1..10).onEach { commentIt ->
+                    (1..10).forEach { commentIt ->
                         comments.save(CommentEntity(postId = it.id, content = "comments $commentIt of ${it.id}"))
                     }
                     log.debug("saved: $it")

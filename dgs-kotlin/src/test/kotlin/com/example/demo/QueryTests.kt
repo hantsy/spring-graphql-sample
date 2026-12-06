@@ -113,6 +113,6 @@ class QueryTests {
         val result = dgsQueryExecutor.execute(query, mapOf("id" to postId))
 
         result.errors.size shouldBe 1
-        result.errors[0].extensions["errorType"] shouldBe "NOT_FOUND"
+        result.errors[0].extensions!!["errorType"] shouldBe "NOT_FOUND"
     }
 }
