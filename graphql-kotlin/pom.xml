@@ -15,8 +15,8 @@
 	<description>graphql-kotlin</description>
 	<properties>
 		<java.version>25</java.version>
-		<kotlin.version>2.4.21</kotlin.version>
-		<graphql-kotlin.version>11.0.0</graphql-kotlin.version>
+		<kotlin.version>2.5.0</kotlin.version>
+		<graphql-kotlin.version>11.1.0</graphql-kotlin.version>
 		<mockk.version>1.14.13</mockk.version>
 		<springmockk.version>5.0.1</springmockk.version>
 		<kotest.version>6.2.7</kotest.version>
