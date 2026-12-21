@@ -18,7 +18,7 @@
 		<kotlin.version>2.5.0</kotlin.version>
 		<dgs-platform.version>12.2.0</dgs-platform.version>
 		<dgs-codegen-plugin.version>3.11.0</dgs-codegen-plugin.version>
-		<dgs-codegen-core.version>8.8.0</dgs-codegen-core.version>
+		<dgs-codegen-core.version>8.9.0</dgs-codegen-core.version>
 		<kotlinx-coroutines.version>1.11.0</kotlinx-coroutines.version>
 		<kotest.version>6.2.7</kotest.version>
 		<!-- DGS 12.x needs the Jackson3 provider that json-path 3.0.0 adds -->
