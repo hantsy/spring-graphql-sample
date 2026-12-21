@@ -10,7 +10,7 @@ A chat application has three core responsibilities: load message history, send n
 
 Before you begin, install or prepare the following:
 
-- JDK 25. The samples target Spring Boot 4.1.2 and Kotlin 2.4.x.
+- JDK 25. The samples target Spring Boot 4.2.1 and Kotlin 2.4.x.
 - Node.js 24. The Angular clients use Angular 22 and the Vitest test runner.
 - Git, if you want to clone and run the sample repository.
 

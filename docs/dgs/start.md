@@ -18,7 +18,7 @@ to understand the step.
 
 Before you begin, install or prepare the following:
 
-- Java 25. The examples target Spring Boot 4.1.2 and Spring Framework 7.
+- Java 25. The examples target Spring Boot 4.2.1 and Spring Framework 7.
 - Docker running locally, for PostgreSQL.
 - Git, if you want to clone and run the sample repository.
 
@@ -29,7 +29,7 @@ Maven Wrapper with the project.
 
 Create a Maven project with [Spring Initializr](https://start.spring.io/):
 
-1. Select Java 25 and Spring Boot 4.1.2.
+1. Select Java 25 and Spring Boot 4.2.1.
 2. Set the group to `com.example` and the artifact to `demo` to match the
    package names in the examples.
 3. Add Spring Web, Validation, JDBC API, PostgreSQL Driver, and Lombok.

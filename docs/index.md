@@ -7,7 +7,7 @@ GraphQL Java — the execution engine that every JVM framework builds on — and
 finishes with the two Spring-based frameworks, their history, and their
 relationship.
 
-The examples use Java 25 and Spring Boot 4.1.2 / Spring Framework 7. Some
+The examples use Java 25 and Spring Boot 4.2.1 / Spring Framework 7. Some
 examples are written in Kotlin (Kotlin 2.4.x). This guide is not a Spring
 tutorial; it assumes you can already build a Spring Boot application.
 
