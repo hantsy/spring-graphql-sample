@@ -80,6 +80,7 @@ updates:
       apache-maven:
         patterns:
           - "org.apache.maven:*"
+          - "org.apache.maven.wrapper:*"
       maven-plugins:
         patterns:
           - "org.apache.maven.plugins:*"
