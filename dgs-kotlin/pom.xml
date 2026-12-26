@@ -24,7 +24,7 @@
 		<multipart-spring-graphql.version>2.1.0</multipart-spring-graphql.version>
 		<mockk.version>1.14.13</mockk.version>
 		<springmockk.version>5.0.1</springmockk.version>
-		<kotest.version>6.2.7</kotest.version>
+		<kotest.version>6.3.0</kotest.version>
 	</properties>
 	<repositories>
 		<repository>
